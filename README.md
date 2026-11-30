@@ -1,11 +1,38 @@
-# 💫 About Me:
-Hi, I'm Huseyin Battal.
+# Merhaba, ben Hüseyin Battal
 
-Your full-stack web developer.
+İstanbul'da yazılım geliştiriciyim ve [Çözümce](https://www.cozumce.com)'nin kurucusuyum.
 
-I'm the founder of <a href="https://www.cozumce.com">Çözümce</a>, a personal blog and tool share platform. I'm also a software developer of <a href="https://kinectra.up.railway.app">Kinectra</a>, a physical therapy platform that analyses and prints reports about end-users' physiological situations. 
+## Yaptığım işler
+- Web sitesi ve özel yazılım
+- Web scraping ve veri toplama
+- Chrome eklentisi geliştirme
+- Görüntü işleme ve yapay zeka
+- Zoho CRM ve CRM entegrasyonu
+- 3D sanal tur
 
-I'm fond of LLM and machine learning development. Feel free to ask me any questions about machine learning and deep learning.
+Hizmetler, yayındaki işler ve teklif formu: **[huseyinbattal.cozumce.com](https://huseyinbattal.cozumce.com/)**
+
+## İletişim
+Proje için portföydeki formu kullanabilir ya da [LinkedIn](https://www.linkedin.com/in/huseyin-battal/) üzerinden yazabilirsiniz.
+
+---
+
+# Hi, I'm Hüseyin Battal
+
+I'm a software developer in Istanbul and the founder of [Çözümce](https://www.cozumce.com).
+
+## What I do
+- Websites and custom software
+- Web scraping and data collection
+- Chrome extension development
+- Image processing and AI
+- Zoho CRM and CRM integration
+- 3D virtual tours
+
+Services, live work and a quote form: **[huseyinbattal.cozumce.com/en](https://huseyinbattal.cozumce.com/en)**
+
+## Contact
+Use the form on my portfolio or message me on [LinkedIn](https://www.linkedin.com/in/huseyin-battal/).
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=plastic)](https://www.linkedin.com/in/huseyin-battal/) [![Kaggle](https://img.shields.io/badge/Kaggle-035a7d?style=plastic&logo=kaggle&logoColor=white)](https://www.kaggle.com/huseyinbattal) 
